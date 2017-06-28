@@ -1,6 +1,6 @@
 ## # 컴퓨터의 git key를 등록
  
- ssh-keygen -t rsa -b 4096 -C "yjlee@hubmedia.kr"
+ ssh-keygen -t rsa -b 4096 -C "yjlee@email.co.kr"
  
  홈으로 이동
  cd ~
